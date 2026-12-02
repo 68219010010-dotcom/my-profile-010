@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <!-- Header Gradient -->
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#172b45" />
+      <stop offset="100%" stop-color="#1e3a5f" />
+    </linearGradient>
+
+    <!-- Card Gradient -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb300" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <!-- Blue Button Gradient -->
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="windowShadow" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f2747" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="800" height="480" fill="url(#bgGradient)" rx="16" />
+
+  <!-- Ambient background glow elements -->
+  <circle cx="120" cy="80" r="140" fill="#38bdf8" opacity="0.08" filter="blur(40px)" />
+  <circle cx="700" cy="400" r="160" fill="#f59e0b" opacity="0.08" filter="blur(50px)" />
+
+  <!-- Browser Window Wrapper -->
+  <g transform="translate(40, 30)" filter="url(#windowShadow)">
+    <!-- Browser Frame Outer -->
+    <rect width="720" height="420" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+
+    <!-- Browser Title Bar -->
+    <rect width="720" height="42" rx="12" fill="#0f172a" />
+    <!-- Fix rounded bottom corners of title bar -->
+    <rect y="30" width="720" height="12" fill="#0f172a" />
+    <line x1="0" y1="42" x2="720" y2="42" stroke="#334155" stroke-width="1" />
+
+    <!-- Window Dots -->
+    <circle cx="24" cy="21" r="6" fill="#ef4444" />
+    <circle cx="44" cy="21" r="6" fill="#f59e0b" />
+    <circle cx="64" cy="21" r="6" fill="#10b981" />
+
+    <!-- Address Bar -->
+    <rect x="180" y="9" width="360" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="360" y="25" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="middle">
+      🔒 https://my-profile.local/portfolio
+    </text>
+
+    <!-- Browser Webpage Content Area -->
+    <g transform="translate(0, 43)">
+      <!-- Webpage Background -->
+      <rect width="720" height="377" fill="#ffb300" rx="0" />
+
+      <!-- Site Header / Navbar inside page -->
+      <rect width="720" height="46" fill="#172b45" />
+      <text x="36" y="29" fill="#eeff00" font-family="system-ui, sans-serif" font-weight="bold" font-size="16">
+        My Profile
+      </text>
+
+      <!-- Nav links -->
+      <g transform="translate(460, 28)" font-family="system-ui, sans-serif" font-size="12" font-weight="600">
+        <text x="0" y="0" fill="#ffffff">เกี่ยวกับฉัน</text>
+        <text x="70" y="0" fill="#ffffff">ทักษะ</text>
+        <text x="120" y="0" fill="#eeff00">ผลงาน</text>
+      </g>
+      <!-- Theme toggle mini pill in mock navbar -->
+      <rect x="640" y="11" width="56" height="24" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1" />
+      <text x="668" y="27" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">
+        🌙 ธีม
+      </text>
+
+      <!-- Main Profile Mini Card -->
+      <g transform="translate(60, 64)" filter="url(#cardShadow)">
+        <rect width="600" height="280" rx="14" fill="#eeff00" />
+
+        <!-- Profile Avatar Placeholder -->
+        <circle cx="100" cy="90" r="50" fill="#0f172a" stroke="#00ff99" stroke-width="4" />
+        <text x="100" y="96" fill="#00ff99" font-family="system-ui, sans-serif" font-size="32" text-anchor="middle" font-weight="bold">👨‍💻</text>
+
+        <!-- Profile Info -->
+        <text x="180" y="60" fill="#ff0000" font-family="system-ui, sans-serif" font-size="22" font-weight="900">
+          ธนศักดิ์ อินทุย (ปาย)
+        </text>
+        <text x="180" y="86" fill="#172b45" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">
+          รหัสประจำตัว: 68219010010
+        </text>
+        <text x="180" y="108" fill="#172b45" font-family="system-ui, sans-serif" font-size="13">
+          คติประจำใจ: มองผมโบ๋มุมโก๋ผมก็มี
+        </text>
+
+        <!-- Mini Skills Pills -->
+        <g transform="translate(180, 126)">
+          <rect x="0" y="0" width="60" height="24" rx="12" fill="#2862ef" />
+          <text x="30" y="16" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">HTML</text>
+
+          <rect x="70" y="0" width="55" height="24" rx="12" fill="#2862ef" />
+          <text x="97" y="16" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">CSS</text>
+
+          <rect x="135" y="0" width="90" height="24" rx="12" fill="#2862ef" />
+          <text x="180" y="16" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">JavaScript</text>
+        </g>
+
+        <!-- Inner Project Banner inside card -->
+        <g transform="translate(36, 172)">
+          <rect width="528" height="84" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+          <rect width="6" height="84" rx="3" fill="#ef28ce" />
+          <text x="24" y="28" fill="#172b45" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">
+            🚀 เว็บไซต์ My Profile (Portfolio)
+          </text>
+          <text x="24" y="48" fill="#475569" font-family="system-ui, sans-serif" font-size="12">
+            รองรับ Light Mode / Dark Mode • ระบบรายละเอียดผลงาน Modal • ประมาณการค่าบริการ
+          </text>
+
+          <!-- Interactive Action Mock Buttons -->
+          <rect x="24" y="58" width="120" height="20" rx="4" fill="#2862ef" />
+          <text x="84" y="72" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">
+            🔍 ดูรายละเอียด
+          </text>
+
+          <rect x="154" y="58" width="130" height="20" rx="4" fill="#10b981" />
+          <text x="219" y="72" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">
+            💰 คำนวณค่าบริการ
+          </text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

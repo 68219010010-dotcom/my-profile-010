@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - ธนศักดิ์ อินทุย</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- ========================================================
+         HEADER & NAVIGATION
+         ======================================================== -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="เมนูหลัก">
+            <a href="#about" class="brand">My Profile</a>
+            <div class="nav-menu">
+                <a href="#about" class="nav-link">เกี่ยวกับฉัน</a>
+                <a href="#skills" class="nav-link">ทักษะ</a>
+                <a href="#portfolio" class="nav-link">ผลงาน</a>
+                <a href="register.html" class="nav-link">สมัครสมาชิก</a>
+
+                <!-- ปุ่มสลับโหมดสี (Light Mode / Dark Mode) -->
+                <button id="themeToggleBtn" class="theme-toggle-btn" type="button" aria-label="สลับธีม สว่าง / มืด" aria-pressed="false" title="สลับธีม สว่าง / มืด">
+                    <span id="themeIcon" class="theme-icon" aria-hidden="true">🌙</span>
+                    <span id="themeText" class="theme-text">Dark Mode</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================================================
+         MAIN CONTENT
+         ======================================================== -->
+    <main>
+        <!-- ส่วนที่ 1: ข้อมูลส่วนตัว (About) -->
+        <section class="profile-card" id="about">
+            <div class="profile-header">
+                <img
+                    src="68219010010.jpg"
+                    alt="รูปโปรไฟล์ของธนศักดิ์ อินทุย"
+                    class="profile-image"
+                >
+                <h1>My Profile</h1>
+                <p id="welcomeMessage" class="welcome-message" aria-live="polite">ยินดีต้อนรับสู่ Portfolio ของฉัน</p>
+            </div>
+
+            <div class="profile-details">
+                <p class="detail-row">
+                    <span class="detail-label">ชื่อ-นามสกุล:</span>
+                    <span id="fullname" class="detail-value">ธนศักดิ์ อินทุย</span>
+                </p>
+                <p class="detail-row">
+                    <span class="detail-label">ชื่อเล่น:</span>
+                    <span id="nickname" class="detail-value">ปาย</span>
+                </p>
+                <p class="detail-row">
+                    <span class="detail-label">รหัสประจำตัว:</span>
+                    <span id="studentID" class="detail-value">68219010010</span>
+                </p>
+            </div>
+
+            <section class="motto">
+                <h2>คติประจำใจ</h2>
+                <p id="motto">มองผมโบ๋มุมโก๋ผมก็มี</p>
+            </section>
+
+            <div class="greeting-box">
+                <button id="greetingBtn" type="button" class="btn-greeting">
+                    <span aria-hidden="true">👋</span> ทักทาย
+                </button>
+                <p id="greetingMessage" aria-live="polite">ยินดีต้อนรับสู่โปรไฟล์ของฉัน</p>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 2: ทักษะ (Skills) -->
+        <section class="content-section" id="skills">
+            <h2>ทักษะ</h2>
+            <div class="skill-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 3: ผลงาน (Projects / Portfolio) -->
+        <section class="content-section" id="portfolio">
+            <h2>ผลงาน</h2>
+
+            <!-- ระบบกรองหมวดหมู่ผลงาน (Project Filter Controls) -->
+            <div class="filter-container">
+                <span class="filter-label">กรองตามหมวดหมู่:</span>
+                <div class="filter-group" role="group" aria-label="กรองหมวดหมู่ผลงาน">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+                        <span class="filter-icon" aria-hidden="true">📁</span> ทั้งหมด
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+                        <span class="filter-icon" aria-hidden="true">🌐</span> เว็บไซต์
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="app" aria-pressed="false">
+                        <span class="filter-icon" aria-hidden="true">📱</span> แอปพลิเคชัน
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">
+                        <span class="filter-icon" aria-hidden="true">🎨</span> การออกแบบ
+                    </button>
+                </div>
+            </div>
+
+            <!-- กล่องรายการผลงาน (Portfolio Grid) -->
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- ผลงานที่ 1: เว็บไซต์ My Profile (หมวดเว็บไซต์ - โครงสร้างและข้อมูลเดิมครบถ้วน) -->
+                <article class="portfolio-item" data-category="web">
+                    <div class="portfolio-item-header">
+                        <span class="category-badge">เว็บไซต์ (Web)</span>
+                        <h3>เว็บไซต์ My Profile</h3>
+                        <p>เว็บไซต์แนะนำข้อมูลส่วนตัว จัดทำด้วย HTML, CSS และ JavaScript</p>
+                    </div>
+
+                    <!-- ปุ่มดูรายละเอียดผลงาน -->
+                    <div class="portfolio-actions">
+                        <button id="openProjectDetailsBtn" class="btn-project-details" type="button" data-project-id="profile">
+                            <span class="btn-icon" aria-hidden="true">🔍</span> ดูรายละเอียดผลงาน
+                        </button>
+                    </div>
+
+                    <!-- เครื่องมือประมาณการค่าบริการ (เดิม) -->
+                    <div class="cost-estimator">
+                        <h4>ประมาณการค่าบริการพัฒนาเว็บไซต์</h4>
+                        <p>ค่าพัฒนาเว็บไซต์หน้าละ 500 บาท</p>
+                        <button id="estimateCostBtn" type="button">คำนวณค่าบริการ</button>
+                        <p id="estimateResult" aria-live="polite">กรุณากดปุ่มเพื่อประเมินค่าบริการ</p>
+                    </div>
+                </article>
+
+                <!-- ผลงานที่ 2: ระบบคำนวณผลการเรียน (หมวดแอปพลิเคชัน) -->
+                <article class="portfolio-item" data-category="app">
+                    <div class="portfolio-item-header">
+                        <span class="category-badge">แอปพลิเคชัน (App)</span>
+                        <h3>ระบบคำนวณผลการเรียน (GPA Calculator)</h3>
+                        <p>เว็บแอปพลิเคชันคำนวณเกรดเฉลี่ยสะสมและหน่วยกิต พัฒนาด้วย JavaScript</p>
+                    </div>
+
+                    <div class="portfolio-actions">
+                        <button class="btn-project-details" type="button" data-project-id="gpa">
+                            <span class="btn-icon" aria-hidden="true">🔍</span> ดูรายละเอียดผลงาน
+                        </button>
+                    </div>
+                </article>
+
+                <!-- ผลงานที่ 3: ระบบร้านค้าออนไลน์ (หมวดการออกแบบ) -->
+                <article class="portfolio-item" data-category="design">
+                    <div class="portfolio-item-header">
+                        <span class="category-badge">การออกแบบ (Design)</span>
+                        <h3>ระบบร้านค้าออนไลน์ (E-Commerce UI Design)</h3>
+                        <p>การออกแบบและจัดโครงสร้างหน้าเว็บร้านค้าออนไลน์ด้วย CSS Grid และ Flexbox</p>
+                    </div>
+
+                    <div class="portfolio-actions">
+                        <button class="btn-project-details" type="button" data-project-id="ecommerce">
+                            <span class="btn-icon" aria-hidden="true">🔍</span> ดูรายละเอียดผลงาน
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- ข้อความเมื่อไม่พบผลงานในหมวดหมู่ที่เลือก -->
+            <p id="noProjectsMessage" class="no-projects-msg" hidden>ไม่พบผลงานในหมวดหมู่นี้</p>
+        </section>
+    </main>
+
+    <!-- ========================================================
+         MODAL: รายละเอียดผลงาน (Project Details Modal)
+         ======================================================== -->
+    <div id="projectModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-card">
+            <header class="modal-header">
+                <h3 id="modalTitle" class="modal-title">เว็บไซต์ My Profile</h3>
+                <button type="button" class="modal-close-icon" id="closeModalBtn" aria-label="ปิดหน้าต่างรายละเอียด">&times;</button>
+            </header>
+
+            <div class="modal-body">
+                <figure class="modal-figure">
+                    <img src="images/project-preview.svg" alt="ภาพประกอบผลงาน" class="modal-image" id="modalImage">
+                    <figcaption class="modal-caption" id="modalCaption">ภาพจำลองส่วนต่อประสานและฟังก์ชันของเว็บไซต์ My Profile</figcaption>
+                </figure>
+
+                <div class="modal-content-details">
+                    <h4>คำอธิบายผลงาน</h4>
+                    <p class="modal-description" id="modalDescription">
+                        เว็บไซต์แนะนำข้อมูลส่วนตัวและผลงาน (Personal Portfolio Website) พัฒนาขึ้นด้วยโครงสร้าง HTML5 ที่ถูกต้องตามหลัก Semantic Web ตกแต่งสไตล์ด้วย CSS3 พร้อมระบบ Responsive Design รองรับทุกขนาดหน้าจอ และควบคุมการโต้ตอบด้วย JavaScript (Vanilla JS) โดยไม่พึ่งพา Framework ภายนอก
+                    </p>
+
+                    <h4>คุณสมบัติและฟังก์ชันหลัก</h4>
+                    <ul class="modal-features" id="modalFeatures">
+                        <li><strong>ระบบเปลี่ยนธีม (Theme Mode):</strong> รองรับการสลับโหมด Light Mode และ Dark Mode ได้อย่างราบรื่น สบายตา พร้อมบันทึกสถานะลงใน LocalStorage</li>
+                        <li><strong>ระบบกรองผลงาน (Project Filter):</strong> กรองผลงานตามหมวดหมู่ หรือแสดงทั้งหมดได้อย่างสะดวกรวดเร็ว</li>
+                        <li><strong>หน้าต่างรายละเอียดผลงาน (Project Details Modal):</strong> มีปุ่มดูรายละเอียด แสดงชื่อผลงาน คำอธิบายอย่างเป็นระเบียบ และภาพประกอบ พร้อมปุ่มปิดหน้าต่าง</li>
+                        <li><strong>ระบบคำนวณราคา (Cost Estimator):</strong> คำนวณราคาประเมินการพัฒนาเว็บไซต์ตามจำนวนหน้าที่ผู้ใช้ระบุได้แบบอัตโนมัติ</li>
+                        <li><strong>การออกแบบ Responsive:</strong> จัดเลย์เอาต์ให้สวยงามเป็นระเบียบทั้งบน Desktop, Tablet และ Mobile</li>
+                    </ul>
+
+                    <h4>เทคโนโลยีที่ใช้ในการพัฒนา</h4>
+                    <div class="modal-tags" id="modalTags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript (ES6+)</span>
+                        <span class="tech-tag">Responsive UI</span>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="modal-footer">
+                <button type="button" class="btn-close-modal" id="closeModalFooterBtn">ปิดหน้าต่าง</button>
+            </footer>
+        </div>
+    </div>
+
+    <!-- ========================================================
+         FOOTER
+         ======================================================== -->
+    <footer class="site-footer">
+        <p>My Profile</p>
+        <p>สร้างด้วย HTML, CSS และ JavaScript</p>
+    </footer>
+</body>
+</html>

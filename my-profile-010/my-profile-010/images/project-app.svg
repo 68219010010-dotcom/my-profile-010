@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="appBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <linearGradient id="scoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <filter id="shadowApp" x="-10%" y="-10%" width="125%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="480" fill="url(#appBgGrad)" rx="16" />
+
+  <!-- Window Frame -->
+  <g transform="translate(40, 30)" filter="url(#shadowApp)">
+    <rect width="720" height="420" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+
+    <!-- Title Bar -->
+    <rect width="720" height="42" rx="12" fill="#0f172a" />
+    <rect y="30" width="720" height="12" fill="#0f172a" />
+    <line x1="0" y1="42" x2="720" y2="42" stroke="#334155" stroke-width="1" />
+
+    <circle cx="24" cy="21" r="6" fill="#ef4444" />
+    <circle cx="44" cy="21" r="6" fill="#f59e0b" />
+    <circle cx="64" cy="21" r="6" fill="#10b981" />
+
+    <rect x="200" y="9" width="320" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="360" y="25" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">
+      📊 GPA Calculator - ระบบคำนวณผลการเรียน
+    </text>
+
+    <!-- App Content Area -->
+    <g transform="translate(30, 60)">
+      <!-- Left: GPA Overview Card -->
+      <g transform="translate(0, 0)">
+        <rect width="260" height="320" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1" />
+        <text x="130" y="40" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle" font-weight="600">
+          เกรดเฉลี่ยสะสม (GPAX)
+        </text>
+
+        <!-- Big Score Ring -->
+        <circle cx="130" cy="130" r="65" fill="none" stroke="#1e293b" stroke-width="12" />
+        <circle cx="130" cy="130" r="65" fill="none" stroke="url(#scoreGrad)" stroke-width="12"
+                stroke-dasharray="408" stroke-dashoffset="60" stroke-linecap="round" transform="rotate(-90 130 130)" />
+        <text x="130" y="140" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="900" text-anchor="middle">
+          3.85
+        </text>
+
+        <!-- Status Badges -->
+        <rect x="50" y="220" width="160" height="30" rx="15" fill="#10b981" opacity="0.2" />
+        <text x="130" y="240" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">
+          ✓ ผลการเรียนดีเยี่ยม
+        </text>
+        <text x="130" y="280" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">
+          หน่วยกิตสะสม: 64 / 64 หน่วย
+        </text>
+      </g>
+
+      <!-- Right: Course List Table -->
+      <g transform="translate(280, 0)">
+        <rect width="380" height="320" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1" />
+        <text x="24" y="36" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">
+          รายวิชาและผลการเรียน
+        </text>
+
+        <!-- Table Header -->
+        <rect x="20" y="54" width="340" height="28" rx="6" fill="#1e293b" />
+        <text x="36" y="72" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">รหัสวิชา &amp; รายชื่อ</text>
+        <text x="240" y="72" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">หน่วยกิต</text>
+        <text x="320" y="72" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">เกรด</text>
+
+        <!-- Rows -->
+        <g transform="translate(20, 92)" font-family="system-ui, sans-serif" font-size="13">
+          <!-- Row 1 -->
+          <rect width="340" height="42" rx="6" fill="#1e293b" opacity="0.6" />
+          <text x="16" y="26" fill="#f8fafc" font-weight="600">Web Programming (HTML/JS)</text>
+          <text x="230" y="26" fill="#cbd5e1">3.0</text>
+          <rect x="290" y="10" width="36" height="22" rx="6" fill="#10b981" />
+          <text x="308" y="26" fill="#ffffff" font-weight="bold" text-anchor="middle">A</text>
+
+          <!-- Row 2 -->
+          <g transform="translate(0, 48)">
+            <rect width="340" height="42" rx="6" fill="#1e293b" opacity="0.6" />
+            <text x="16" y="26" fill="#f8fafc" font-weight="600">UI/UX Design Systems</text>
+            <text x="230" y="26" fill="#cbd5e1">3.0</text>
+            <rect x="290" y="10" width="36" height="22" rx="6" fill="#10b981" />
+            <text x="308" y="26" fill="#ffffff" font-weight="bold" text-anchor="middle">A</text>
+          </g>
+
+          <!-- Row 3 -->
+          <g transform="translate(0, 96)">
+            <rect width="340" height="42" rx="6" fill="#1e293b" opacity="0.6" />
+            <text x="16" y="26" fill="#f8fafc" font-weight="600">Database Management</text>
+            <text x="230" y="26" fill="#cbd5e1">3.0</text>
+            <rect x="290" y="10" width="36" height="22" rx="6" fill="#3b82f6" />
+            <text x="308" y="26" fill="#ffffff" font-weight="bold" text-anchor="middle">B+</text>
+          </g>
+
+          <!-- Row 4 (Action button) -->
+          <g transform="translate(0, 152)">
+            <rect width="340" height="32" rx="6" fill="#2563eb" />
+            <text x="170" y="21" fill="#ffffff" font-weight="bold" font-size="12" text-anchor="middle">
+              + เพิ่มรายวิชาและคำนวณใหม่
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
