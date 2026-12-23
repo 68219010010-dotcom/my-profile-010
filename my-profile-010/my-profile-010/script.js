@@ -357,3 +357,22 @@ if (registerForm && registerResult) {
         registerResult.innerHTML = '';
     });
 }
+
+// ====================================================================
+// 7. ทดสอบการเชื่อมต่อ Supabase (Supabase Connection Test)
+// ====================================================================
+window.testConnection = async function testConnection() {
+  try {
+    const { data, error } = await window.supabaseClient
+      .from('profiles').select('id, full_name, nickname, bio')
+      .order('id', { ascending: true }).limit(1).maybeSingle();
+    if (error) throw error;
+    if (!data) return console.warn("⚠️ ไม่พบแถวที่อ่านได้ใน profiles");
+    console.log("✅ เชื่อมต่อ Supabase สำเร็จ");
+    console.log("✅ อ่านข้อมูลจากตาราง profiles สำเร็จ");
+    console.log(data);
+  } catch (error) {
+    console.error("❌ เชื่อมต่อหรืออ่านข้อมูลไม่สำเร็จ", error.message);
+  }
+};
+window.testConnection();
